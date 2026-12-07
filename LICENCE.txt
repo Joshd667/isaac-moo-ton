@@ -1,0 +1,48 @@
+Isaac Moo-ton, the Spherical Cow physics tutor: licence
+=======================================================
+
+Copyright (c) Spherical Cow. All rights reserved, except for the permission below.
+
+This kit holds the tutor's instructions, its skills, and the Spherical Cow course notes,
+figures and questions inside them (together, "the kit").
+
+
+What you may do
+---------------
+
+If you are a teacher, a school, a college or another place of education, you may, free
+of charge:
+
+  1. download the kit;
+  2. use it to set up the tutor in your own organisation's AI assistant (such as
+     Microsoft Copilot), following the setup guide;
+  3. let your own students and staff use that tutor;
+  4. change the tutor's instructions to suit your students.
+
+
+What you may not do
+-------------------
+
+  1. Use any part of the kit for anything other than running the tutor. For example,
+     you may not take the notes, figures or questions out of it to make worksheets,
+     slides, websites, apps, courses, books or a different chatbot.
+  2. Share the kit, or a copy you have changed, outside your organisation. Send people
+     to the download page instead, so they get the latest version.
+  3. Sell the kit or the tutor, or charge anyone to use them.
+  4. Use any part of the kit to train, fine-tune or test an AI model, or put it in a
+     dataset.
+  5. Remove or change this licence, or the name Spherical Cow, in the kit.
+
+If you want to use it in a way this licence does not allow, ask first through
+sphericalcow.co.uk.
+
+
+No warranty
+-----------
+
+The kit is given as it is, with no warranty of any kind. An AI tutor can be wrong.
+Before you share it with students, test it with the checks in the setup guide, and make
+sure it fits your school's policies on AI, data protection and safeguarding. You are
+responsible for how it is used in your organisation.
+
+This permission ends automatically if you break these terms.
