@@ -1,6 +1,6 @@
 # Isaac Moo-ton, the Spherical Cow physics tutor
 
-A free A-level Physics tutor that a teacher sets up in their school's own Microsoft Copilot and shares with their students. He teaches from the [Spherical Cow](https://sphericalcow.co.uk) course notes: he explains a topic a little at a time with the notes' own figures, coaches students through questions without giving the answer away, checks their working, and quizzes them from banks of checked questions.
+A free A-level Physics tutor that a teacher sets up in their school's own Microsoft Copilot and shares with their students. He teaches from the [Spherical Cow](https://sphericalcow.co.uk) course notes: he explains a topic a little at a time with the notes' own figures, coaches students through questions without giving the answer away, checks their working, and quizzes them from the notes.
 
 It works on the free version of Copilot (Copilot Chat), so students need no paid licence, and it runs inside the school's own Microsoft 365.
 
